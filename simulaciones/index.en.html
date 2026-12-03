@@ -171,6 +171,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
 }
 @media (hover:none){.card p{display:none}.list .card p{display:-webkit-box}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.mosaic a,#toTop,.dd-btn svg,.card p{transition:none}}
+/* Pantallas ultra anchas (p. ej. 3440x1440): solo se activa desde 2200 px, no altera el resto */
+@media (min-width:2200px){.wrap{max-width:1900px}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1f6f6f">
