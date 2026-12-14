@@ -25,7 +25,7 @@ function page(en) {
     '<title>' + esc(L.title) + ' · ' + (en ? '3D Simulator' : 'Simulador 3D') + '</title>\n<meta name="description" content="' + esc(L.desc) + '">\n<meta name="color-scheme" content="dark light">\n' +
     '<link rel="icon" href="' + icon(M.color) + '">\n<link rel="stylesheet" href="../../kit/simkit.css?v=20261102a">\n<link rel="stylesheet" href="sim.css?v=' + V.css + '">\n' +
     scripts.map(s => '<script defer src="' + s + '"></script>').join('\n') + '\n' + (en ? '<link rel="alternate" hreflang="es" href="index.html">\n' : '<link rel="alternate" hreflang="en" href="index.en.html">\n') +
-    '</head>\n<body>\n<noscript>' + (en ? 'This simulator needs JavaScript.' : 'Este simulador necesita JavaScript.') + '</noscript>\n</body>\n</html>\n';
+    '</head>\n<body>\n<noscript>' + (en ? 'This simulator needs JavaScript.' : 'Este simulador necesita JavaScript.') + '</noscript>\n<script data-goatcounter="https://labmacedonia.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n</body>\n</html>\n';
 }
 
 // Evalúa app.js con objetos de relleno para obtener etapas y preguntas
@@ -66,7 +66,7 @@ function guide(en) {
   quiz.forEach((q, i) => { const o = shuffle(q.options.length, i + 7); keys.push(o.indexOf(q.answer)); h += '<div class="q"><p>' + (i + 1) + '. ' + q.q + '</p><ol>' + o.map(k => '<li>' + q.options[k] + '</li>').join('') + '</ol></div>'; });
   h += '<h3>' + t('B. Desarrollo', 'B. Essay') + '</h3>' + G.open.map((q, i) => '<div class="q"><p>' + (i + 1) + '. ' + q[0] + '</p></div>').join('');
   h += '<h2 class="pb">' + t('Solucionario', 'Answer key') + '</h2><h3>' + t('Alternativas', 'Multiple choice') + '</h3><ol class="sol">' + quiz.map((q, i) => '<li><span class="ok">' + 'ABCDEF'[keys[i]] + '</span>. ' + q.options[q.answer] + ' — ' + q.why + '</li>').join('') + '</ol>';
-  h += '<h3>' + t('Desarrollo (pauta)', 'Essay (marking guide)') + '</h3><ol class="sol">' + G.open.map(q => '<li>' + q[1] + '</li>').join('') + '</ol></main></body></html>';
+  h += '<h3>' + t('Desarrollo (pauta)', 'Essay (marking guide)') + '</h3><ol class="sol">' + G.open.map(q => '<li>' + q[1] + '</li>').join('') + '</ol></main><script data-goatcounter="https://labmacedonia.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>';
   return h;
 }
 
