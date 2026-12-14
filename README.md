@@ -284,3 +284,7 @@ Distribuido bajo licencia **MIT**. Consulta el archivo [LICENSE](LICENSE). Las l
 ## Créditos
 
 Laboratorio MACEDONIA ([sitio web](https://lab-macedonia.github.io/sitio-web/)) · Universidad Metropolitana de Ciencias de la Educación (UMCE), Chile.
+
+## Privacidad
+
+Los sitios publicados miden visitas de forma anónima con [GoatCounter](https://www.goatcounter.com/), sin cookies ni datos personales.
